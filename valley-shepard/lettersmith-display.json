@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "project_id": "c73eb44e-6fe1-425c-819d-92684d191fb9",
+  "source_fingerprint": "4b7932da8200878ca2106458efab7d508becdcc608b86054b77a0f4afb9246b1",
+  "output_mode": "display",
+  "pages": [
+    {
+      "id": "cover",
+      "type": "cover",
+      "name": "",
+      "source": "gallery/pages/page-3fa405a8301ace34d11cf44a/artwork.png"
+    },
+    {
+      "id": "letter",
+      "type": "letter",
+      "name": "",
+      "source": "gallery/pages/page-f80105efab6d863fd8fc243d/artwork.png"
+    },
+    {
+      "id": "back",
+      "type": "end_page",
+      "name": "",
+      "source": "gallery/pages/page-3c482346f375027677fa8a0d/artwork.png"
+    }
+  ],
+  "animations": {},
+  "files": {
+    "index.html": "7dc4aaa0c34b4de5fca784290853a577f1df89f537b5b0055629eb0996d042f1",
+    "script.js": "77f63034131729042f85828f866d6074139327bae66953aa21f5b8c6a3d3e7e7",
+    "styles.css": "b96f112989f7fc20691d28cc6d8c03c37be8cfd0a8214d1ec2c1b6673b8f533b",
+    "gallery/controls/bannerman.png": "7ae67f9f5a2265885874e963ed8c001fb7fefd1ec167574476bf9111e8d4c9a6",
+    "gallery/controls/cleft.png": "ae24a8dde8e55d53fe8c6a879435101577c2a7f0e754de0d183404798a152bfd",
+    "gallery/controls/cright.png": "4dc8913f91aa3b8387bf8ca544999d6ae93fb4e76ab96d2bce228e499ae955c2",
+    "gallery/controls/exitfullscreen.png": "799b527237b2c99376d912886b61dbc0836cacdf3ed090bb090b95742f8a07d0",
+    "gallery/controls/fullscreen.png": "6dcba1a275ef533b2568700f70c299a9788d764d37c4eb62c6247993db4e3b2e",
+    "gallery/controls/npage.png": "f10358f584b3736c685b9d1dc5bb1b6db2f793dcbf33f99ccb94012dccde2427",
+    "gallery/controls/ppage.png": "e92ebbd362a84cd86cd40ffab8206a6e207f1dc70a641399fda0e2f5494b7355",
+    "gallery/controls/restart.png": "6f874c58fe749cd2e4002e78e42c7c6b27d344fca9152478dba5d13bc5dfc10a",
+    "gallery/controls/showmessageicon.png": "d569d3d220d8d4a7ecd93fcf7da272d5177835665be98810e434800b60ef02aa",
+    "gallery/controls/voloff.png": "13d8ed3a25f9d936937da6399565b6c2b9dd52a5a675d4e05d4c14e40bc10478",
+    "gallery/controls/volon.png": "c137bd37dd25c66c9a32422738100b87926559705c6712aabc235398e40a09de",
+    "gallery/fonts/ls-font-1-1-895fdea742cd.ttf": "895fdea742cdccd53e8ce847a7d2d9c3ddbd7ebdbe0444e88246f0f9e4e2526d",
+    "gallery/sounds/glissando.mp3": "93f13ffd21a8ee07237b59458f099de1f5f2995f701cc82181b29aa1da8d0a74",
+    "gallery/sounds/lettersmith-sound.json": "72cbbf1414e2415da7572cfa787eb1248e6722e0e213bfd7ad73c5028a3f586a",
+    "gallery/sounds/music-001.mp3": "2600b79893c9e3820490d45dbb310d378b360ffef3498abbabd8bdd1bea1b32a",
+    "gallery/sounds/transitions/classic/flip1.mp3": "f612e33c811da51f767a186b897c7f6c7dcee5c3406085d357ab9058dad1fb39",
+    "gallery/sounds/transitions/classic/flip10.mp3": "5e0e6a9ffaf980e572f774c5206271adbf272f2188b87e2a9f3c2f385831a533",
+    "gallery/sounds/transitions/classic/flip2.mp3": "6d554ff82a3f861fbc8f042b04beedf493558f5c3192578a3753be7949ae2db6",
+    "gallery/sounds/transitions/classic/flip3.mp3": "5583ce6f2cfd66ae6dcc640efd2aee6d521b52dc054efedf1f85cec2831dc10c",
+    "gallery/sounds/transitions/classic/flip4.mp3": "d66729f1f1def170f796ac33d96a095bd9a1761f9fb78c2c55f2fd8d6ff92724",
+    "gallery/sounds/transitions/classic/flip5.mp3": "89bbf7025d8c50f073ea0f8941fa9dcf6ce2142a74b610cc9c7d159920a25391",
+    "gallery/sounds/transitions/classic/flip6.mp3": "835ac5f98e6c42977497294cf0e6bf6ff0122d46431fccc4e60671ad3b809184",
+    "gallery/sounds/transitions/classic/flip7.mp3": "6fc444320b3cffb1b2a70e4df696315f1073b6ecbebb9c762bde917e697e8a31",
+    "gallery/sounds/transitions/classic/flip8.mp3": "2f305ffcad6864e490e67609c33ec156c3bc0ea1faa700c13e795eff5726096b",
+    "gallery/sounds/transitions/classic/flip9.mp3": "3211064fa42b6a1b45816a6e13edf67b555fbab86308eafb3f9ea237d9280fe2",
+    "gallery/sounds/transitions/curtain/close-open.mp3": "725a67b50a82550176af0f1978106764dbc19277b5eb905adbb4c22e147ee4bb",
+    "gallery/sounds/transitions/envelope/open-letter.mp3": "5e6179181829e18d2940349bed912ac8bde931b2115ab18077da721d2f22d508",
+    "gallery/sounds/transitions/envelope/return-letter.mp3": "2fec6cf8238a94ae595772536e5a19bc2a7e1de30703ec163f8793cf22b16647",
+    "gallery/sounds/transitions/pixelate/dissolve-reveal.mp3": "bdb24f642ea316eef3b6cb99416bb4e77a7f46f36da14a1ae0ed6dc272a81e78",
+    "gallery/sounds/transitions/shuffle_deal/deal.mp3": "fe3ae591c0904c126737eec69ac6528152969c9812e6036f0a0352ea8b570fe8",
+    "gallery/sounds/transitions/shuffle_deal/return.mp3": "60f1b5204be623604130d4cf1a5684d7fa27cdf62ab4f20d5a55a3f5c1bed737",
+    "gallery/pages/page-3c482346f375027677fa8a0d/artwork.png": "349ca580a84ba0aa66c1c9603ccdf782f541bf3da2145a9cf20f933237780ff0",
+    "gallery/pages/page-3fa405a8301ace34d11cf44a/artwork.png": "2217c7edeac1a8eb51360c55949efed845df069a678a7324dec59211743f8922",
+    "gallery/pages/page-f80105efab6d863fd8fc243d/artwork.png": "ff4f0b12a5309b83bf08d88bbaf0f22b623c842058fe8bb47e3d0ee78285db34"
+  },
+  "warnings": []
+}

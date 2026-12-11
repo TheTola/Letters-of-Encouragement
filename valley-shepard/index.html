@@ -4,29 +4,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-0nZfn7EPH-j2xKT2pwkUztodL8elSY5x'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-Lq7WbFj0odmBXYcO9CBmfxHHdlIKlogh'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
   <title>Valley &amp; Shepard</title>
   <link rel="stylesheet" href="styles.css">
 
-  <link rel="preload" as="image" href="gallery/pages/cover.png" fetchpriority="high">
+  <link rel="preload" as="image" href="gallery/pages/page-3fa405a8301ace34d11cf44a/artwork.png" fetchpriority="high">
   <link rel="preload" as="image" href="gallery/controls/cleft.png" fetchpriority="high">
   <link rel="preload" as="image" href="gallery/controls/cright.png" fetchpriority="high">
   <link rel="preload" as="image" href="gallery/controls/bannerman.png">
   <link rel="preload" as="audio" href="gallery/sounds/glissando.mp3">
-  <link rel="preload" as="audio" href="gallery/sounds/music.mp3" type="audio/mpeg">
+  <link rel="preload" as="audio" href="gallery/sounds/music-001.mp3">
 </head>
 
-<body>
-  <main id="letter-preview">
+<body data-playback-id="c73eb44e-6fe1-425c-819d-92684d191fb9:4b7932da8200878ca2106458efab7d508becdcc608b86054b77a0f4afb9246b1">
+  <div id="loading-status" role="status">Preparing your letter…</div>
+  <main id="letter-preview" data-transition="classic">
   <div id="curtain-overlay" aria-hidden="false" role="button" tabindex="0" aria-labelledby="begin-button">
     <img id="curtain-left"  src="gallery/controls/cleft.png"  alt="" aria-hidden="true" decoding="async" fetchpriority="high">
     <img id="curtain-right" src="gallery/controls/cright.png" alt="" aria-hidden="true" decoding="async" fetchpriority="high">
     <span id="begin-button" contenteditable="false">Tap to Begin</span>
+    <div id="phone-start-controls" hidden>
+      <button id="phone-open" class="hud-button" type="button">Open Letter</button>
+      <button id="phone-start-sound" class="hud-button" type="button" aria-label="Sound" aria-pressed="false">Sound Off</button>
+      <button id="phone-start-over" class="hud-button" type="button" hidden>Start Over</button>
+    </div>
   </div>
   <div
     id="title-banner"
     aria-hidden="true"
-    style="--title-banner-text-rgb:119,119,119"
+    style="--title-banner-text-rgb:6,6,6"
   >
     <img
       id="title-banner-art"
@@ -45,30 +51,28 @@
     type="button"
     title="Enter fullscreen"
     aria-label="Enter fullscreen"
-  >Fullscreen</button>
+  >Fullscreen<template>
+    <img src="gallery/controls/fullscreen.png" alt="" aria-hidden="true">
+    <img src="gallery/controls/exitfullscreen.png" alt="" aria-hidden="true">
+  </template></button>
 
   <div id="slideshow" aria-hidden="true">
-    <div id="turn" aria-hidden="true">
-      <div class="sheet sheet-front visible" id="sheetFront">
-        <img id="turnFrontImg" alt="">
-      </div>
-    </div>
-    <div id="turnShadow" aria-hidden="true"></div>
+    <canvas id="turn" aria-hidden="true" hidden></canvas>
 
-    <section class="slide active" data-index="0" data-page-type="cover" id="slide-0">
-      <img src="gallery/pages/cover.png" alt="Cover" decoding="async" fetchpriority="high">
+    <section class="slide active" data-index="0" data-canonical="true" data-page-type="cover" data-page-id="cover" data-page-name="Cover" id="page-3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6">
+      <img src="gallery/pages/page-3fa405a8301ace34d11cf44a/artwork.png" alt="Cover" decoding="async" fetchpriority="high">
     </section>
 
-    <section class="slide" data-index="1" data-page-type="wall" id="slide-1">
-      <img src="gallery/pages/letter.png" alt="Letter" decoding="async">
+    <section class="slide" data-index="1" data-canonical="true" data-page-type="letter" data-page-id="letter" data-page-name="Letter" id="page-f80105efab6d863fd8fc243d269094469e2277e8f12e5a0a9f401e88494f7b4b">
+      <img src="gallery/pages/page-f80105efab6d863fd8fc243d/artwork.png" alt="Letter" decoding="async">
     </section>
 
-    <section class="slide" data-index="2" data-page-type="back" id="slide-2">
-      <img src="gallery/pages/back.png" alt="End Page" decoding="async">
+    <section class="slide" data-index="2" data-canonical="true" data-page-type="end_page" data-page-id="back" data-page-name="End Page" id="page-3c482346f375027677fa8a0d6830a32714d4f13f9e94c2d9e215e0ac205ad4e5">
+      <img src="gallery/pages/page-3c482346f375027677fa8a0d/artwork.png" alt="End Page" decoding="async">
     </section>
-      <div class="text-wall" id="textWall" role="dialog" aria-modal="false" aria-label="Message text" aria-hidden="true" tabindex="-1" style="--message-overlay-rgb:15,15,15;--message-overlay-center-rgb:19,19,19;--message-overlay-edge-rgb:15,15,15;--message-overlay-opacity:0.910;--message-overlay-surface-opacity:0.910;--message-overlay-border:rgba(255,255,255,.07);--message-overlay-inner-border:rgba(255,255,255,.035);--message-overlay-shadow:0 20px 56px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.035);--message-ink:#f1eee8;--adaptive-max-lightness:0.030;--wall-fade-ms:900ms;">
-        <button id="close-text" class="hud-button hud-button-close" type="button" title="Close Text" aria-label="Close message" aria-controls="textWall">&times;</button>
-        <div class="text-wall-content" id="textWallContent"><style type="text/css">.lettersmith-defaults p,.lettersmith-defaults li{white-space:pre-wrap}.lettersmith-defaults hr{height:1px;border-width:0}.lettersmith-defaults li.unchecked::marker{content:"\2610"}.lettersmith-defaults li.checked::marker{content:"\2612"}</style><div class="lettersmith-defaults"><!-- lettersmith-style-state:v2:eyJibG9ja3MiOlt7Im92ZXJyaWRlcyI6W10sInN0eWxlIjoidGl0bGUifSx7Im92ZXJyaWRlcyI6W10sInN0eWxlIjpudWxsfSx7Im92ZXJyaWRlcyI6W10sInN0eWxlIjpudWxsfSx7Im92ZXJyaWRlcyI6W10sInN0eWxlIjpudWxsfSx7Im92ZXJyaWRlcyI6W3siZW5kIjo1NSwibWFzayI6WyJmb250X2NvbG9yIl0sInN0YXJ0IjowfV0sInN0eWxlIjpudWxsfV0sImRlZmluaXRpb25zIjp7InN0eWxlcyI6eyJoZWFkaW5nXzEiOnsiZm9udF9jb2xvciI6IiNmMWVlZTgiLCJmb250X2ZhbWlseSI6IlBhcHlydXMiLCJmb250X3NpemUiOjI0LjAsImZvbnRfd2VpZ2h0Ijo3MDAsIml0YWxpYyI6ZmFsc2UsInBhcmFncmFwaCI6bnVsbCwic3RyaWtldGhyb3VnaCI6ZmFsc2UsInVuZGVybGluZSI6ZmFsc2V9LCJoZWFkaW5nXzIiOnsiZm9udF9jb2xvciI6IiNmMWVlZTgiLCJmb250X2ZhbWlseSI6IlBhcHlydXMiLCJmb250X3NpemUiOjIwLjAsImZvbnRfd2VpZ2h0Ijo3MDAsIml0YWxpYyI6ZmFsc2UsInBhcmFncmFwaCI6bnVsbCwic3RyaWtldGhyb3VnaCI6ZmFsc2UsInVuZGVybGluZSI6ZmFsc2V9LCJoZWFkaW5nXzMiOnsiZm9udF9jb2xvciI6IiNmMWVlZTgiLCJmb250X2ZhbWlseSI6IlBhcHlydXMiLCJmb250X3NpemUiOjE4LjAsImZvbnRfd2VpZ2h0Ijo3MDAsIml0YWxpYyI6ZmFsc2UsInBhcmFncmFwaCI6bnVsbCwic3RyaWtldGhyb3VnaCI6ZmFsc2UsInVuZGVybGluZSI6ZmFsc2V9LCJub3JtYWxfdGV4dCI6eyJmb250X2NvbG9yIjoiI2YxZWVlOCIsImZvbnRfZmFtaWx5IjoiUGFweXJ1cyIsImZvbnRfc2l6ZSI6MTYuMCwiZm9udF93ZWlnaHQiOjQwMCwiaXRhbGljIjpmYWxzZSwicGFyYWdyYXBoIjpudWxsLCJzdHJpa2V0aHJvdWdoIjpmYWxzZSwidW5kZXJsaW5lIjpmYWxzZX0sInN1YnRpdGxlIjp7ImZvbnRfY29sb3IiOiIjZjFlZWU4IiwiZm9udF9mYW1pbHkiOiJQYXB5cnVzIiwiZm9udF9zaXplIjoyMC4wLCJmb250X3dlaWdodCI6NDAwLCJpdGFsaWMiOnRydWUsInBhcmFncmFwaCI6bnVsbCwic3RyaWtldGhyb3VnaCI6ZmFsc2UsInVuZGVybGluZSI6ZmFsc2V9LCJ0aXRsZSI6eyJmb250X2NvbG9yIjoiI2YxZWVlOCIsImZvbnRfZmFtaWx5IjoiUGFweXJ1cyIsImZvbnRfc2l6ZSI6MjguMCwiZm9udF93ZWlnaHQiOjcwMCwiaXRhbGljIjpmYWxzZSwicGFyYWdyYXBoIjpudWxsLCJzdHJpa2V0aHJvdWdoIjpmYWxzZSwidW5kZXJsaW5lIjpmYWxzZX19LCJ2ZXJzaW9uIjoyfSwic2NoZW1hX3ZlcnNpb24iOjJ9 -->
+      <div class="text-wall" id="page-f80105efab6d863fd8fc243d269094469e2277e8f12e5a0a9f401e88494f7b4b-message" data-page-id="letter" data-has-message="true" role="dialog" aria-modal="false" aria-label="Message — Letter" aria-hidden="true" tabindex="-1" style="--message-overlay-rgb:15,15,15;--message-overlay-center-rgb:19,19,19;--message-overlay-edge-rgb:15,15,15;--message-overlay-opacity:0.910;--message-overlay-surface-opacity:0.910;--message-overlay-border:rgba(255,255,255,.07);--message-overlay-inner-border:rgba(255,255,255,.035);--message-overlay-shadow:0 20px 56px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.035);--message-ink:#f1eee8;--adaptive-max-lightness:0.030;--wall-fade-ms:900ms;">
+        <button id="page-f80105efab6d863fd8fc243d269094469e2277e8f12e5a0a9f401e88494f7b4b-close" class="hud-button hud-button-close close-text" type="button" title="Close Text" aria-label="Close message" aria-controls="page-f80105efab6d863fd8fc243d269094469e2277e8f12e5a0a9f401e88494f7b4b-message">&times;</button>
+        <div class="text-wall-content" id="page-f80105efab6d863fd8fc243d269094469e2277e8f12e5a0a9f401e88494f7b4b-content"><style type="text/css">.lettersmith-defaults p,.lettersmith-defaults li{white-space:pre-wrap}.lettersmith-defaults hr{height:1px;border-width:0}.lettersmith-defaults li.unchecked::marker{content:"\2610"}.lettersmith-defaults li.checked::marker{content:"\2612"}</style><div class="lettersmith-defaults">
 
 <!-- lettersmith-message:v2 -->
 
@@ -78,12 +82,14 @@
 <p style="margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px">I pray that God continues to guide you, bless you, and give you strength through whatever comes your way. Keep moving forward, stay encouraged, and never forget that with God, all things are possible.</p>
 <p align="center" style="margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px"><a href="ultralink:%E2%80%94%20Philippians%204%3A13" style="white-space:normal"><span style="font-weight:700; font-style:italic; color:#fffb82">“I can do all this through him who gives me strength.”</span></a><span style="font-weight:700; color:#fffb82"> </span><span style="font-weight:700"><br></span></p></div></div>
       </div>
+    <div id="page-navigation" aria-label="Page navigation"><span aria-hidden="true">Pages</span><select id="page-selector" aria-label="Go to page" disabled><option value="0">1 — Cover</option><option value="1">2 — Letter</option><option value="2">3 — End Page</option></select></div>
     <button id="prev" class="nav-button" type="button" title="Previous page" aria-label="Previous page">
       <img src="gallery/controls/ppage.png" alt="" aria-hidden="true">
     </button>
     <button id="next" class="nav-button" type="button" title="Next page" aria-label="Next page">
       <img src="gallery/controls/npage.png" alt="" aria-hidden="true">
     </button>
+    <span id="page-status" role="status" aria-live="polite"></span>
 
     <div id="viewer-actions" aria-label="Letter controls">
       <div id="viewer-actions-left">
@@ -93,7 +99,9 @@
           type="button"
           title="Restart letter"
           aria-label="Restart letter"
-        >Restart</button>
+        >Restart<template>
+          <img src="gallery/controls/restart.png" alt="" aria-hidden="true">
+        </template></button>
         <button
           id="mute-button"
           class="hud-button viewer-action"
@@ -111,12 +119,19 @@
       type="button"
       title="Show Message"
       aria-label="Show message"
-      aria-controls="textWall"
+      
       aria-expanded="false"
       aria-hidden="true"
     >
       <img src="gallery/controls/showmessageicon.png" alt="" aria-hidden="true" decoding="async">
     </button>
+
+    <div id="phone-controls" hidden>
+      <div id="phone-page-actions">
+        <button id="phone-finish" class="hud-button" type="button" hidden>Finish</button>
+      </div>
+      <div id="phone-navigation" role="group" aria-label="Letter navigation and sound"></div>
+    </div>
   </div>
 
   <div id="volume-control" aria-hidden="true">
@@ -137,14 +152,15 @@
   <audio id="bg-music" preload="auto" playsinline></audio>
   <audio id="bg-music-standby" preload="auto" playsinline></audio>
 
-  <script nonce="0nZfn7EPH-j2xKT2pwkUztodL8elSY5x">
+  <script nonce="Lq7WbFj0odmBXYcO9CBmfxHHdlIKlogh">
     const INITIAL_VOLUME = 23;
-    const MUSIC_PLAYLIST = ["gallery/sounds/music.mp3"];
+    const INITIAL_MUTED = false;
+    const MUSIC_PLAYLIST = ["gallery/sounds/music-001.mp3"];
     const MUSIC_CROSSFADE_MS = 0;
     const IMAGE_ANIMATIONS = {};
     const HAS_MESSAGE = true;
   </script>
 
-  <script nonce="0nZfn7EPH-j2xKT2pwkUztodL8elSY5x" src="script.js"></script>
+  <script nonce="Lq7WbFj0odmBXYcO9CBmfxHHdlIKlogh" src="script.js"></script>
 </body>
 </html>
