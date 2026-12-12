@@ -368,4 +368,4 @@ body.stage-ready #volume-control{opacity:1;visibility:visible;pointer-events:aut
 
 @media (max-height:360px){#letter-preview{--viewer-base-size:clamp(30px,16vh,52px)}}
 
-:root{--cover-turn-rgb:54,54,54;--page-turn-rgb:224,224,224}
+:root{--cover-turn-rgb:54,54,54;--page-turn-rgb:178,178,177}
