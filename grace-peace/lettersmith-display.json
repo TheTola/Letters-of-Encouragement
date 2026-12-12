@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project_id": "151db714-ebb3-46c8-8adf-fd22a611a735",
-  "source_fingerprint": "86f237f03e2c9e8278329a765f29b5f5406a7139700077296f9e78bc1f6cd348",
+  "source_fingerprint": "5543246fbaa5d583522d3eb8be4b6c728b0e88e861a8d2e35856b7376c72a5e5",
   "output_mode": "display",
   "pages": [
     {
@@ -31,9 +31,9 @@
   ],
   "animations": {},
   "files": {
-    "index.html": "50c407c9ca5d76c953b0f2efa105e3fcda480c965f598f9e16730c6ba5f1e29f",
+    "index.html": "4f6b6fcbdd87ea99385c13af4bb03d5e87f235686d8a79402f38f1b044e05a95",
     "script.js": "77f63034131729042f85828f866d6074139327bae66953aa21f5b8c6a3d3e7e7",
-    "styles.css": "7317e552d642330bef5495bfa3fc379a1b5510f8f6f6030aa5358f85a9fdc4d3",
+    "styles.css": "108ac1c440b2664d24b4c1d1147aeaf06fa53e87631e020196a5b4d160a4ab63",
     "gallery/controls/bannerman.png": "e2754339a55d3df58f9ef3d7723c6d6d6f62d455b575f43e3f7864c18fd94791",
     "gallery/controls/cleft.png": "61728371c5e3d78ac894a8ccd4799009b2638831155b95b6e83a12d439c29cbf",
     "gallery/controls/cright.png": "a45e54fda3c4dc4feba496e147f10005f38fba9681bb5c39651a844fee041901",
@@ -45,8 +45,8 @@
     "gallery/controls/showmessageicon.png": "d569d3d220d8d4a7ecd93fcf7da272d5177835665be98810e434800b60ef02aa",
     "gallery/controls/voloff.png": "13d8ed3a25f9d936937da6399565b6c2b9dd52a5a675d4e05d4c14e40bc10478",
     "gallery/controls/volon.png": "c137bd37dd25c66c9a32422738100b87926559705c6712aabc235398e40a09de",
-    "gallery/fonts/ls-font-1-1-5b4a73788f01.ttf": "5b4a73788f013c252eb5877a7974e5836eeffc1189dd7319a219080fcc908f80",
-    "gallery/fonts/ls-font-2-1-895fdea742cd.ttf": "895fdea742cdccd53e8ce847a7d2d9c3ddbd7ebdbe0444e88246f0f9e4e2526d",
+    "gallery/fonts/ls-font-1-1-895fdea742cd.ttf": "895fdea742cdccd53e8ce847a7d2d9c3ddbd7ebdbe0444e88246f0f9e4e2526d",
+    "gallery/fonts/ls-font-2-1-5b4a73788f01.ttf": "5b4a73788f013c252eb5877a7974e5836eeffc1189dd7319a219080fcc908f80",
     "gallery/sounds/glissando.mp3": "93f13ffd21a8ee07237b59458f099de1f5f2995f701cc82181b29aa1da8d0a74",
     "gallery/sounds/lettersmith-sound.json": "4a320d34b8cbd753bd6335d3efb6dad53f59b0167d79be8419969e39cfc71cfc",
     "gallery/sounds/music-001.mp3": "9d31e970724036cd5040482564a02c56dcdef4f9012fd67f52f49cacf0b632d7",
