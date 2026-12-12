@@ -148,6 +148,11 @@ body.stage-ready #slideshow{opacity:1;visibility:visible;pointer-events:auto}
 .text-wall-content > :last-child{margin-bottom:0 !important}
 .text-wall-content :where(p,div,blockquote,ul,ol,h1,h2,h3,h4,table){margin-left:0 !important;margin-right:0 !important}
 .text-wall-content :where(img,table){height:auto}
+#letter-preview:not(.phone-viewer) .text-wall.has-image-text:not(.canvas-message){height:calc(100% - var(--control-rail) - var(--bottom-control-rail))}
+#letter-preview:not(.phone-viewer) .text-wall.has-image-text:not(.canvas-message) .text-wall-viewport{position:absolute;inset:var(--wall-frame-pad);overflow:auto}
+.ls-image-text-page{position:relative;height:100%}
+.ls-image-text-layer{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
+.ls-image-text-layer img{position:absolute;width:100%;height:auto;max-height:60%;object-fit:contain}
 .text-wall.canvas-message{inset:auto;left:var(--message-left);top:var(--message-top);width:var(--message-width);height:var(--message-height);max-height:none;margin:0;padding:0;border:0;overflow:visible;transform:scale(var(--canvas-scale));transform-origin:top left;transition:opacity var(--motion-overlay),visibility 0s linear var(--duration-overlay)}
 .text-wall.canvas-message.is-open{transform:scale(var(--canvas-scale));transition-delay:0s}
 .canvas-message .text-wall-viewport{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;border-radius:inherit;scrollbar-width:thin}

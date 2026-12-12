@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project_id": "c73eb44e-6fe1-425c-819d-92684d191fb9",
-  "source_fingerprint": "4b7932da8200878ca2106458efab7d508becdcc608b86054b77a0f4afb9246b1",
+  "source_fingerprint": "0f62284d1ef0952e6a0186cb4c6579834e9dca241cb3e9c38380449c81aa046a",
   "output_mode": "display",
   "pages": [
     {
@@ -25,9 +25,9 @@
   ],
   "animations": {},
   "files": {
-    "index.html": "7dc4aaa0c34b4de5fca784290853a577f1df89f537b5b0055629eb0996d042f1",
+    "index.html": "1c6f17d738e320d53e4e90ebc2c29fd419aac632bde207d8bde0f2e3ae676406",
     "script.js": "77f63034131729042f85828f866d6074139327bae66953aa21f5b8c6a3d3e7e7",
-    "styles.css": "b96f112989f7fc20691d28cc6d8c03c37be8cfd0a8214d1ec2c1b6673b8f533b",
+    "styles.css": "5ed94dfc06f8bb62d50552773091a362651270e29d85d9f0719dfb0aa7458982",
     "gallery/controls/bannerman.png": "7ae67f9f5a2265885874e963ed8c001fb7fefd1ec167574476bf9111e8d4c9a6",
     "gallery/controls/cleft.png": "ae24a8dde8e55d53fe8c6a879435101577c2a7f0e754de0d183404798a152bfd",
     "gallery/controls/cright.png": "4dc8913f91aa3b8387bf8ca544999d6ae93fb4e76ab96d2bce228e499ae955c2",
@@ -41,7 +41,7 @@
     "gallery/controls/volon.png": "c137bd37dd25c66c9a32422738100b87926559705c6712aabc235398e40a09de",
     "gallery/fonts/ls-font-1-1-895fdea742cd.ttf": "895fdea742cdccd53e8ce847a7d2d9c3ddbd7ebdbe0444e88246f0f9e4e2526d",
     "gallery/sounds/glissando.mp3": "93f13ffd21a8ee07237b59458f099de1f5f2995f701cc82181b29aa1da8d0a74",
-    "gallery/sounds/lettersmith-sound.json": "72cbbf1414e2415da7572cfa787eb1248e6722e0e213bfd7ad73c5028a3f586a",
+    "gallery/sounds/lettersmith-sound.json": "e22f9b72d4a701260c762eb69f18268851fe1eaf0972a5b081b36a917ac8f61e",
     "gallery/sounds/music-001.mp3": "2600b79893c9e3820490d45dbb310d378b360ffef3498abbabd8bdd1bea1b32a",
     "gallery/sounds/transitions/classic/flip1.mp3": "f612e33c811da51f767a186b897c7f6c7dcee5c3406085d357ab9058dad1fb39",
     "gallery/sounds/transitions/classic/flip10.mp3": "5e0e6a9ffaf980e572f774c5206271adbf272f2188b87e2a9f3c2f385831a533",
